@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #eef1f5;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.service img {
+  display: block;
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  background: #ddd;
+}
+
+.service-body {
+  padding: 22px 8px 8px;
+}
+
+.service-body h2 {
+  margin: 0 0 12px;
+  font-size: 1.8rem;
+  color: #1e3a5f;
+}
+
+.service-body p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #666;
+}
+
+/* Tablet: image a little smaller */
+@media (max-width: 992px) {
+  .service img {
+    height: 260px;
+  }
+
+  .service-body h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Phone: 1 column */
+@media (max-width: 700px) {
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .service img {
+    height: 220px;
+  }
+}
